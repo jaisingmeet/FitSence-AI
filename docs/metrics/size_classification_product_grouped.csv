@@ -1,0 +1,9 @@
+model,accuracy_pct,accuracy_raw
+Distance-based Baseline,15.2,0.152
+Decision Tree (ML),73.4,0.734
+Random Forest (ML),74.5,0.745
+Gradient Boosting (ML),73.4,0.734
+SVM (ML),26.4,0.264
+k-NN (ML),63.6,0.636
+Logistic Regression (ML),29.2,0.292
+Neural Network / MLP (DL),40.4,0.404

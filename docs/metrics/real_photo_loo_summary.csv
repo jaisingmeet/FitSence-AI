@@ -1,0 +1,5 @@
+measurement,raw_loo_mae_cm,bias_loo_mae_cm,linear_loo_mae_cm,active_calibration_bias_cm,active_calibration_loo_mae_cm
+chest,7.25,3.62,4.67,-6.5,2.66
+waist,5.63,7.84,8.39,0.0,4.3
+hip,5.23,5.73,5.32,0.0,4.29
+shoulder,14.34,3.79,4.50,13.0,2.1

@@ -1,0 +1,25 @@
+{
+  "name": "fashion-ai",
+  "version": "1.0.0",
+  "description": "Optional Myntra catalog scraper (educational reference) for FitSense AI",
+  "main": "scraper/src/main.js",
+  "type": "module",
+  "scripts": {
+    "login": "node scraper/src/loginSetup.js",
+    "start": "node scraper/src/main.js",
+    "retry-failed": "node scraper/src/retryFailed.js",
+    "size-guide": "node scraper/src/scrapeSizeGuide.js",
+    "canonical": "node scraper/src/canonicalMain.js",
+    "canonical-listings": "node scraper/src/canonicalMain.js --stage listings",
+    "canonical-details": "node scraper/src/canonicalMain.js --stage details",
+    "canonical-export": "node scraper/src/canonicalMain.js --stage export"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.1",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.62.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

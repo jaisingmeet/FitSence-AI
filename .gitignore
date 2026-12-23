@@ -1,0 +1,75 @@
+# Secrets & authentication (NEVER commit)
+.env
+.env.*
+!.env.example
+myntra-auth.json
+*auth*.json
+.auth/
+*cookies*
+*storage-state*
+*storageState*
+*secret*
+*token*
+*.pem
+*.key
+
+# Private local evaluation data
+final/data/private/
+tap_measurement.txt
+
+# Python & Node environments
+.venv/
+.venv_test/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+
+# Backups, logs, temp & local audit folders
+*.bak
+*.bak_*
+*.layout_backup
+*.v2_integrated
+app_v6_backup.py
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
+logs/
+scratch/
+/screenshots/
+output/
+repo_phase2/
+final/runtime/
+
+# Personal / non-consented test photos
+final/test_images/
+final/static/tryon_demo/
+meet_photo.jpg
+test_roadster_*.jpg
+final/reports/body_detection_test.png
+
+# Large model weights (download via scripts/download_models.py)
+*.pt
+*.pth
+*.onnx
+*.task
+final/Models/VITION-HD/
+final/Models/cache/
+final/Models/Xboost bodym/
+final/Models/size_best_model.pkl
+final/Models/size_random_forest.pkl
+final/Models/size_xgboost.json
+final/Models/fitsense_v2_models.joblib
+final/Models/rendomforest bodym/*.pkl
+
+# Bulk / scraped datasets (use final/data/sample/ instead)
+scraper_output/
+data/brands/
+*.jsonl
+final/data/brands/
+final/data/myntra/
+final/data/canonical/
+final/data/garments/
+final/data/master_size_dataset.csv

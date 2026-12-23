@@ -1,0 +1,72 @@
+[
+  {
+    "release_file": "size_best_model.pkl",
+    "target": "final/Models/size_best_model.pkl",
+    "size_bytes": 49113282,
+    "sha256": "5e3dcfe13745d1be5fc0b93fe6eb5af5f5dcc04edbb4340ba27650e16b204fc5",
+    "official_url": null
+  },
+  {
+    "release_file": "fitsense_v2_models.joblib",
+    "target": "final/Models/fitsense_v2_models.joblib",
+    "size_bytes": 11143488,
+    "sha256": "ed7fea9e1aff2e16a356ddf58e7fa040a865df89684ab2bd72d9fa69f00450e6",
+    "official_url": null
+  },
+  {
+    "release_file": "label_encoders.pkl",
+    "target": "final/Models/label_encoders.pkl",
+    "size_bytes": 3237,
+    "sha256": "81885a1adbe2b43e570dbda38a8bee4dca90b109cdc169d0900633f4432caf6d",
+    "official_url": null
+  },
+  {
+    "release_file": "feature_columns.json",
+    "target": "final/Models/feature_columns.json",
+    "size_bytes": 575,
+    "sha256": "95d796075480ab4d9c918365c66e5ce8ade2aabe53d9e1cf241fbf0e21213e59",
+    "official_url": null
+  },
+  {
+    "release_file": "pose_landmarker_full.task",
+    "target": "final/Models/pose_landmarker_full.task",
+    "size_bytes": 9398198,
+    "sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+    "official_url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task"
+  },
+  {
+    "release_file": "best.pt",
+    "target": "final/Models/YOLO  DeepFashion2 pretrained model/best.pt",
+    "size_bytes": 6502749,
+    "sha256": "09934778761bd8e7f8ef258127ecbf68c72b544efa2a77f258d2868124409420",
+    "official_url": null
+  },
+  {
+    "release_file": "feature_medians.pkl",
+    "target": "final/Models/rendomforest bodym/feature_medians.pkl",
+    "size_bytes": 1624,
+    "sha256": "5abb3353ca849575068ee39bff06d0560e9240344e7f5619ffe5908f52728098",
+    "official_url": null
+  },
+  {
+    "release_file": "label_encoder.pkl",
+    "target": "final/Models/rendomforest bodym/label_encoder.pkl",
+    "size_bytes": 489,
+    "sha256": "a52fea326660f5959e692ab6a68d24a5a2cce4757736163c0692bb465ec69ba7",
+    "official_url": null
+  },
+  {
+    "release_file": "rf_gender_classifier.pkl",
+    "target": "final/Models/rendomforest bodym/rf_gender_classifier.pkl",
+    "size_bytes": 1160585,
+    "sha256": "bc7192c373c3a5cd86172adec94c81435ac9f63cc6214f4d2aa8e7e58e8dfe81",
+    "official_url": null
+  },
+  {
+    "release_file": "rf_weight_regressor.pkl",
+    "target": "final/Models/rendomforest bodym/rf_weight_regressor.pkl",
+    "size_bytes": 17783665,
+    "sha256": "6afe1726385f34d7d4f21eeffd7ead1675386620a806759c6b6ec527e17c5dd7",
+    "official_url": null
+  }
+]

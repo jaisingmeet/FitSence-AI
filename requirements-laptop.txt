@@ -1,0 +1,27 @@
+# FitSense AI — Laptop / Local Requirements (Python 3.10 or 3.11, Windows 64-bit / Linux)
+# IMPORTANT:
+#   1. Do NOT use Python 3.13/3.14 (MediaPipe 0.10.21 does not support them).
+#   2. On Windows, install Microsoft Visual C++ 2015-2022 Redistributable (x64) first
+#      to avoid WinError 1114 (c10.dll / MediaPipe DLL initialization failed).
+#   3. Install PyTorch (CPU) FIRST before this file:
+#        py -3.10 -m pip install "torch<=2.14.0" "torchvision<=0.29.0" --index-url https://download.pytorch.org/whl/cpu
+#        py -3.10 -m pip install -r requirements-laptop.txt
+#   4. Do NOT upgrade numpy to 2.x (MediaPipe requires numpy 1.26.4).
+
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+opencv-python-headless==4.10.0.84
+Pillow==10.3.0
+matplotlib==3.8.4
+mediapipe==0.10.21
+scikit-learn==1.7.1
+joblib==1.6.0
+xgboost==3.2.0
+ultralytics==8.4.239
+Flask==3.0.3
+Werkzeug==3.0.4
+tqdm==4.66.4
+requests>=2.31.0
+certifi>=2024.0.0
+gradio_client==2.7.2

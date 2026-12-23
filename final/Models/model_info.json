@@ -1,0 +1,30 @@
+{
+  "best_model_name": "Voting",
+  "best_model_path": "final/Models/size_best_model.pkl",
+  "rf_test_acc": 0.85,
+  "xgb_test_acc": 0.8553,
+  "voting_test_acc": 0.8624,
+  "rf_cv_mean": 0.7005,
+  "xgb_cv_mean": 0.7281,
+  "features_used": [
+    "chest_in",
+    "waist_in",
+    "across_shoulder_in",
+    "sleeve_length_in",
+    "front_length_in",
+    "hip_in",
+    "brand",
+    "category",
+    "fit"
+  ],
+  "size_classes": [
+    "4XL",
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS",
+    "XXL",
+    "XXXL"
+  ]
+}

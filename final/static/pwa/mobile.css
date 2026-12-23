@@ -1,0 +1,116 @@
+/* FitSense AI: mobile-first fixes on top of the page styles (phones, tablets, installed app).
+ * Loaded after the inline styles of every page; desktop (> 900px) is unchanged except the two stacking fixes. */
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button, a, label, .flow-tab-btn, .mode-pill { touch-action: manipulation; -webkit-tap-highlight-color: rgba(12, 76, 138, 0.12); }
+
+/* the trust strip (3D scan / precision / try-on) was painted under the fixed aurora background */
+.trust-bar-section { position: relative; z-index: 2; }
+
+/* ---------------------------------------------------------------- tablets and phones */
+@media (max-width: 900px) {
+  /* grid tracks may shrink below their content (a 2,300 px wide scan card came from the brand pills) */
+  .top-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .top-grid > *, .clean-card, .fit-hero-row > * { min-width: 0; max-width: 100%; }
+  .clean-card table, .size-chart-wrap table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  img, video, canvas { max-width: 100%; }
+
+  /* heavy decorative effects: off on touch devices (battery, smooth scrolling) */
+  .aurora-orb, .cursor-spotlight { display: none !important; }
+  .clean-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .clean-card:hover { border-color: var(--border-subtle, rgba(31, 55, 93, 0.1)); }
+
+  /* inputs: 16px stops iPhone Safari from zooming in on focus */
+  input, select, textarea { font-size: 16px !important; }
+
+  /* the app tab bar takes the bottom of the screen */
+  body.fs-has-tabbar { padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
+  body.fs-has-tabbar .fs-room-btn { bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important; }
+  body.fs-has-tabbar .fs-install { bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* ---------------------------------------------------------------- phones */
+@media (max-width: 700px) {
+  /* header: solid, compact; the tab bar replaces the hidden menu and "Back to Home" */
+  .header-nav { background: rgba(255, 255, 255, 0.97) !important; backdrop-filter: none !important; }
+  .header-nav .btn-nav-back, .header-nav .search-box { display: none !important; }
+  .nav-container { padding-left: 14px !important; padding-right: 14px !important; gap: 10px !important; }
+  .header-nav .btn-nav-studio { padding: 8px 12px !important; font-size: 0.78rem !important; white-space: nowrap; }
+
+  .main-container { padding: 0 12px !important; margin-top: 12px !important; gap: 16px !important; }
+  .clean-card { padding: 16px !important; border-radius: 18px !important; }
+  .card-header-row { flex-wrap: wrap; gap: 10px; }
+  .card-title { font-size: 1.1rem !important; }
+
+  /* studio steps (1. Body Scan ... 4. Virtual Try-On): one swipeable row */
+  .studio-steps, .breadcrumb-steps, .flow-steps { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; }
+
+  /* body scan */
+  .flow-tab-btn { font-size: 0.82rem !important; padding: 10px 8px !important; }
+  .dropzone { padding: 22px 14px !important; }
+  .manual-filters-row { gap: 10px !important; }
+
+  /* fit report: stack the size card instead of cutting "BEST FIT RECOMMENDATION" */
+  .rec-hero-card { flex-direction: column !important; text-align: center; align-items: center !important; padding: 18px !important; }
+  .rec-hero-card > * { min-width: 0; max-width: 100%; }
+
+  /* hero carousel and home sections */
+  .hero-slider-section { padding-left: 12px !important; padding-right: 12px !important; }
+  .slide-title { font-size: 2rem !important; line-height: 1.05 !important; }
+  .curated-products-section { padding-left: 12px !important; padding-right: 12px !important; }
+  .site-footer { padding-bottom: 24px; }
+
+  /* product cards: comfortable tap targets */
+  .btn-curated-try, .btn-curated-buy { min-height: 44px; }
+}
+
+/* ---------------------------------------------------------------- the app tab bar (added by pwa.js on small screens) */
+.fs-tabbar { display: none; }
+@media (max-width: 900px) {
+  .fs-tabbar {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    background: rgba(255, 255, 255, 0.98); border-top: 1px solid rgba(31, 55, 93, 0.1);
+    box-shadow: 0 -6px 24px rgba(31, 55, 93, 0.08);
+  }
+  .fs-tabbar a {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-height: 52px; border-radius: 12px; text-decoration: none;
+    color: #5b6b82; font: 700 0.7rem/1.1 var(--font-main, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  }
+  .fs-tabbar a span { font-size: 1.25rem; line-height: 1; }
+  .fs-tabbar a.on { color: #1F375D; background: rgba(12, 76, 138, 0.08); }
+}
+
+/* ---------------------------------------------------------------- the install bar (pwa.js) */
+.fs-install {
+  position: fixed; left: 12px; right: 12px; bottom: 16px; z-index: 1001; max-width: 520px; margin: 0 auto;
+  display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 14px;
+  background: #fff; border: 1px solid rgba(31, 55, 93, 0.12); border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(31, 55, 93, 0.22);
+  font-family: var(--font-main, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif); color: #1F375D;
+}
+.fs-install img { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+.fs-install-text { display: flex; flex-direction: column; gap: 2px; flex: 1; font-size: 0.82rem; min-width: 0; }
+.fs-install-text span { color: #5b6b82; font-size: 0.76rem; }
+.fs-install-go { border: 0; border-radius: 10px; padding: 10px 16px; background: #1F375D; color: #fff; font-weight: 800; cursor: pointer; }
+.fs-install-x { border: 0; background: none; color: #8a97a8; font-size: 1rem; padding: 8px; cursor: pointer; }
+.fs-ios-share { display: inline-block; padding: 0 4px; border: 1px solid #c8d3e0; border-radius: 4px; font-size: 0.7rem; }
+
+/* installed app (standalone): room for the notch / status bar */
+.fs-standalone .header-nav, .fs-standalone .fs-pagebar { padding-top: env(safe-area-inset-top, 0px); }
+
+/* body-scan camera: the back camera is not mirrored; buttons wrap on phones */
+#webcam-video.fs-cam-back { transform: none !important; }
+@media (max-width: 700px) {
+  .camera-actions { flex-wrap: wrap; gap: 8px !important; }
+  .camera-actions .btn-cam { flex: 1 1 45%; min-height: 44px; }
+  .manual-filters-row { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .manual-select-group, .manual-select { min-width: 0 !important; width: 100% !important; }
+}
+
+/* Category | Brand | Color: on phones the Color filter gets its own full-width row */
+@media (max-width: 700px) {
+  .manual-filters-row > .manual-select-group:nth-child(3) { grid-column: 1 / -1; }
+}

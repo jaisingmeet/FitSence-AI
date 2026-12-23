@@ -1,0 +1,15 @@
+{
+  "voting_test_acc": 0.8624,
+  "rf_test_acc": 0.85,
+  "xgb_test_acc": 0.8553,
+  "xgb_cv": 0.7281,
+  "bodym_rf_r2": "0.9700",
+  "bodym_rf_mae": "2.0807",
+  "bodym_rf_rmse": "3.1503",
+  "bodym_rf_gender_acc": "98.56",
+  "bodym_xgb_r2": "0.9696",
+  "bodym_xgb_mae": "2.1087",
+  "bodym_xgb_gender_acc": "97.13",
+  "yolo_map50": "Not available",
+  "yolo_map50_95": "Not available"
+}

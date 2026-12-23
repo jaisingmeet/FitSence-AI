@@ -1,0 +1,37 @@
+{
+  "numeric_features": [
+    "chest_in",
+    "waist_in",
+    "across_shoulder_in",
+    "sleeve_length_in",
+    "front_length_in",
+    "hip_in"
+  ],
+  "categorical_features": [
+    "brand",
+    "category",
+    "fit"
+  ],
+  "all_features": [
+    "chest_in",
+    "waist_in",
+    "across_shoulder_in",
+    "sleeve_length_in",
+    "front_length_in",
+    "hip_in",
+    "brand",
+    "category",
+    "fit"
+  ],
+  "target": "size_label_std",
+  "size_classes": [
+    "4XL",
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS",
+    "XXL",
+    "XXXL"
+  ]
+}

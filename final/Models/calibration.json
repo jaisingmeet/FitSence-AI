@@ -1,0 +1,28 @@
+{
+  "chest": {
+    "kind": "bias",
+    "a": 1.0,
+    "b": -6.5
+  },
+  "waist": {
+    "kind": "raw",
+    "a": 1.0,
+    "b": 0.0
+  },
+  "hip": {
+    "kind": "raw",
+    "a": 1.0,
+    "b": 0.0
+  },
+  "shoulder": {
+    "kind": "bias",
+    "a": 1.0,
+    "b": 13.0
+  },
+  "_loo_mae": {
+    "chest": 2.66,
+    "waist": 4.3,
+    "hip": 4.29,
+    "shoulder": 2.1
+  }
+}

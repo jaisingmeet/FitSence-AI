@@ -1,0 +1,20 @@
+# Tested together (a clean Python 3.10 environment, CPU PyTorch 2.14): every model loads, the body scan gives the same
+# measurements and size as the laptop. ultralytics 8.4 loads the DeepFashion2 YOLO model (trained with 8.4); 8.3 cannot.
+# scikit-learn 1.7.1: the size models were saved with 1.6 / 1.7. mediapipe 0.10.21: 0.10.14 is no longer on PyPI.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+opencv-python-headless==4.10.0.84
+Pillow==10.3.0
+matplotlib==3.8.4
+mediapipe==0.10.21
+scikit-learn==1.7.1
+joblib==1.6.0
+xgboost==3.2.0
+ultralytics==8.4.239
+Flask==3.0.3
+Werkzeug==3.0.4
+tqdm==4.66.4
+requests>=2.31.0
+gradio_client>=1.0.0
+gunicorn==23.0.0
